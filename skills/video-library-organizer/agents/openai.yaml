@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频媒体库整理"
+  short_description: "识别剧集、整理季集编号与字幕、生成本地海报和预览图，并集中确认存疑项"
+  default_prompt: "使用 $video-library-organizer 整理我指定的视频目录，为媒体库生成季集、字幕和图片，遇到无法判定的归属先问我。"
